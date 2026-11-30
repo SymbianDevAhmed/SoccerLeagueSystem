@@ -4,20 +4,6 @@
 
 ---
 
-## 🧪 How points and standings are calculated
-
-Run [`Schedule.java`](src/soccerleaguesystem/Schedule.java) to simulate three matches across six teams. Each goal belongs to the team whose roster contains its scorer. A win earns three points, a draw earns one point per team, and a loss earns zero. The table sorts by points, with teams on equal points appearing in insertion order.
-
-| Fixture | Score | Points earned |
-|---|---|---|
-| Team 1 vs Team 2 | 2–1 | 3 and 0 |
-| Team 3 vs Team 4 | 0–2 | 0 and 3 |
-| Team 5 vs Team 6 | 1–1 | 1 and 1 |
-
-The console also prints each scorer and the minute of the goal. To try a different result, edit the goals in `Schedule.main()` and rerun the demo.
-
----
-
 ## 📌 Project Overview
 
 The system manages soccer teams, players, matches, and goals using Java OOP concepts.
@@ -224,6 +210,6 @@ The project provides practical experience with:
 
 ---
 
-## 👨‍💻 Developer
+## 👨‍💻 Author
 
-**[Ahmed Gaber](https://github.com/SymbianDevAhmed)**
+**Ahmed Gaber**
